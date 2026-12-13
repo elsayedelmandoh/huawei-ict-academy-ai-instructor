@@ -40,3 +40,10 @@ Then open the session file and run the cells from top to bottom. Sessions 1 to 7
 ## Note
 
 The notebooks are published exactly as I taught them, comments included, so some of the explanations are written in the mix of English and Egyptian Arabic I used in class.
+
+## Author
+
+**Elsayed Elmandoh** - NLP/LLM Engineer
+
+- Portfolio: [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+- GitHub: [@elsayedelmandoh](https://github.com/elsayedelmandoh)
